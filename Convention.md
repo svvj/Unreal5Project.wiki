@@ -101,6 +101,7 @@ public:
      * @date 코드 작성일
      */
      void SampleMethod(int param1, int param2);
+}
 ```
 ### 추가 사항
 class 객체 생성 시 getter, setter의 경우 get, set은 소문자로 작성 후 해당 변수를 Pascal case로 작성 (예: getMember, setMember) <br/>
