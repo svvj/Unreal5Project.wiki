@@ -108,4 +108,4 @@ class 객체 생성 시 getter, setter의 경우 get, set은 소문자로 작성
 class 객체 생성 시 웬만하면 GetHash 함수를 정의 하도록 한다.<br/>
 callback 함수의 경우 'on' 키워드를 붙인다.
 ### LOG 관련
-Logging macro issue 확인
+Issues의 [Logging macro 사용법] 확인
